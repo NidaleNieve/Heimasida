@@ -6,22 +6,47 @@ const translations = {
         about_title: "About me",
         about: 'I have worked on various projects, ranging from videogames and cybersecurity to robotics and full-stack web apps. I enjoy creating things that work well both from the ground up, as well as improving and refining existing functionality.',
         about_2: "I am always learning new things and looking for interesting projects. Feel free to reach out if you are interested in working together or have an exciting project I could help you with in this field.",
+
+        //--Feats--
         feats_title: "Achievements",
+
         nemendaraeda_title: "Student Address at Tækniskólinn's Graduation Ceremony",
         nemendaraeda: "I was selected to give the student speech at Tækniskólinn's Spring 2026 graduation ceremony.",
+
         makeathon: "Led a team during the makeathon in the Canary Islands, coordinating teamwork, problem solving, and the development of a technical solution innan þröngs tímaramma.",
+
         forritunarkeppni_title: "National Coding Competition for Upper Secondary Schools",
         forritunarkeppni: "Competed in Iceland's national coding competition for upper secondary schools in 2024 and 2025, winning second place in 2024.",
+
+        //--Education--
         edu_title: "Education",
-        students_title: "Upper-secondary degree in Computer Science",
-        students_school: "Tækniskólinn (Technical College of Reykjavik)",
-        students_text: "I graduated from the Computer Science programme at Tækniskólinn in 2026.<br>I also received the price for Outstanding achievement in the Computer Science track award and gave the student address at the graduation ceremony.",
+
+        ru_students_title: "BSc in Software Engineering",
+        ru_students_school: "Reykjavík University",
+        ru_students_text: "Expected graduation: spring 2029<br>I received a scholarship for first-year students from Reykjavík University.",
+        
+        taekno_students_title: "Upper-secondary degree in Computer Science",
+        taekno_students_school: "Tækniskólinn (Technical College of Reykjavik)",
+        taekno_students_text: "I graduated from the Computer Science programme at Tækniskólinn in 2026.<br>I also received the price for Outstanding achievement in the Computer Science track award and gave the student address at the graduation ceremony.",
+
+        //--Projects--
         projects_title: "Projects",
+
+        kjaran: "Developed a Power Apps solution for barcode scanning, inventory counts, order fulfillment, goods receiving, and job tickets. Used AL to integrate it with Microsoft Dynamics 365 Business Central.",
+
         hola: "Association of Spanish speakers in Iceland - Created a new website for Hola with Wordpress.",
+        
+        vaxa: "Designed and developed a Power Apps application with a database and tools for tracking and managing equipment and spare parts. Used Power Automate to automate data processing.",
+
         gastroswipe: "Easily find restaurants with friends! Full Stack web-app built with Supabase and Next.js. <br>Web Programming II - Final Project.",
+        
         veff1_title: "Festivals in Iceland",
+        
         veff1: "Find festivals in Iceland near you. Built with Javascript and a JSON database. <br>Web Programming I - Final Project",
+        
         vefh3: "Final Project - API-driven movie site built with Flask.",
+        
+        //--Contact--
         contact_title: "Contact",
         contact_text: "Want to work together or just say hi? Send me an email!",
         contact_btn: "Send Email"
@@ -40,7 +65,7 @@ function switchLanguage() {
 
     //skiptir um texta á takkanum
     document.getElementById("lang-switch").innerHTML = currentLang === "is" ? '<img src="assets/Flag_of_the_United_Kingdom.svg" alt="UK Flag">English' : '<img src="assets/Flag_of_Iceland.svg" alt="Icelandic Flag">Íslenska';
-    
+
     //skiptir um texta í öllum elementum með data-translate attributinu
     document.querySelectorAll("[data-translate]").forEach(element => {
         const key = element.getAttribute("data-translate");
