@@ -4,7 +4,7 @@ const translations = {
         subtitle: "Database and Software Developer",
         intro: "I am a hardworking and diligent person with a strong interest in computers. I am very curious, responsible, solution-oriented, and work well independently.<br>Here you can find an overview of my projects and ways to get in touch.",
         about_title: "About me",
-        about: 'I have worked on various projects, ranging from videogames and cybersecurity to robotics and full-stack web apps. I enjoy creating things that work well both from the ground up, as well as improving and refining existing functionality.',
+        about: 'I have worked on various projects, ranging from professional Power Apps and videogames to robotics and full-stack web apps. I enjoy creating things that work well both from the ground up, as well as improving and refining existing functionality.',
         about_2: "I am always learning new things and looking for interesting projects. Feel free to reach out if you are interested in working together or have an exciting project I could help you with in this field.",
 
         //--Feats--
